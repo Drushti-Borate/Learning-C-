@@ -83,5 +83,15 @@ int main() {
     return 0;
 } 
 #------------------------------------------------------------------------------------------------------------------------------#
-*/
 
+# Performing Arithmetic Operations for characters. 
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    char ch = 'a';
+    cout << ch + ch << "\n";
+    return 0;
+}
+*/    
