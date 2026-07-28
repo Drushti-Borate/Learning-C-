@@ -2,8 +2,7 @@
 using namespace std;
 
 int main() {
-    int a = 7, b = 2;
-    double ans = (double)a/b;
-    cout << ans << "\n";
+    char ch = 'a';
+    cout << ch + ch << "\n";
     return 0;
 }
