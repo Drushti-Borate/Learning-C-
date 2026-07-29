@@ -2,8 +2,10 @@
 using namespace std;
 
 int main() {
-    int a = 100 , b = 2;
-    cout << a++ << "\n";
+int a = 10, b = 20 ;
+
+cout << (a>b) << "\n";
 
     return 0;
 }
+
