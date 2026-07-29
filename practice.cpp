@@ -1,6 +1,14 @@
 #include <iostream>
+#include <string>
 using namespace std;
 int main() {           
-cout << (!(10<20)) << "\n";
+string name;
+int age;
+
+    cout << "Enter your name: ";
+    getline(cin, name);
+    cout << "Enter your age: ";
+    cin >> age;    
+    cout << "Hello " << name << ", you are " << age << " years old." <<   "\n";
     return 0;
 }
