@@ -2,16 +2,10 @@
 #include <string>
 using namespace std;
 
+
 int main() {           
-string name;
+string name = "Golu";
 
-int age;
-    cout << "Enter your age: ";
-    cin >> age; 
-    cout << "Enter your name: ";
-    getline(cin, name);    
-    cin.ignore();   
-
-    cout << "Hello " << name << ", you are " << age << " years old." <<   "\n";
+    cout << "Hello, \"" << name << "\"" << "\n";   
     return 0;
 }
