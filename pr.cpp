@@ -1,21 +1,20 @@
 #include <iostream>
+#include <string>
 using namespace std;
 
 int main() {
-int first, second, third, sum, avg;
+    int a, b;
+    int temp = a;
 
-sum = first+second+third;
-avg = sum/3;
+    cout << "Enter first no = ";
+    cin >> a;
 
-cout << "Enter First no : " ;
-cin >> first;
+    cout << "Enter second no = ";
+    cin >> b;
 
-cout << "Enter Second no : " ;
-cin >> second;
+    a = b;
+    b = temp;
 
-cout << "Enter Third no : " ;
-cin >> third;
-
-cout << "The average of three nos is " << (sum)/3 << "\n" ;
-    return 0,
-}    
+    cout << "So after swap : " << a << " and " << b << "\n";
+    return 0;
+}
