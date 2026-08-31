@@ -3,18 +3,14 @@
 using namespace std;
 
 int main() {
-    int a, b;
-    int temp = a;
+    char ch;
+    int result;
+    
+    cout << "Enter your character  = ";
+    cin >> ch;
 
-    cout << "Enter first no = ";
-    cin >> a;
+    result = int(ch);
 
-    cout << "Enter second no = ";
-    cin >> b;
-
-    a = b;
-    b = temp;
-
-    cout << "So after swap : " << a << " and " << b << "\n";
+    cout << "The ASCII Value is : " << result << "\n";
     return 0;
 }
