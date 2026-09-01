@@ -3,14 +3,24 @@
 using namespace std;
 
 int main() {
-    char ch;
-    int result;
-    
-    cout << "Enter your character  = ";
-    cin >> ch;
+    int a;
 
-    result = int(ch);
+    a= 900; 
 
-    cout << "The ASCII Value is : " << result << "\n";
+    if (a<50){
+        cout << "Line 1" <<"\n";
+    }
+    else if (a==50){
+        cout << "Line 2" <<"\n";
+    }
+    else if (a>8){
+        cout << "Line 3" <<"\n";
+    }
+    else if (a>=5){
+        cout << "Line 4" <<"\n";
+    }        
+    else
+        cout << "Last Else";
+   
     return 0;
 }
