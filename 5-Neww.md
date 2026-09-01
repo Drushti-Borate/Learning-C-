@@ -183,3 +183,175 @@ Else-If Ladder
 
 - Multiple conditions check hoti hai. ek condition ke andar or ek do conditions hoti hai.
 
+
+#--------------------------------------------------------------------------------------------------------------------------------------#
+
+# Decision Making Statements:
+
+· if
+
+· if else
+
+· nested if
+
+· else if ladder
+
+· if ladder
+
+· switch case
+
+#------------------------------------------------------------------------------------------------------------------------------#
+#                                                       Practice Questions 
+#------------------------------------------------------------------------------------------------------------------------------#
+1) Take two nos. as input and print the larger no.
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    int f,s;
+
+   cout << "Enter first no :  ";
+   cin >> f;
+
+    cout << "Enter second no :  " ;
+   cin >> s;
+
+    if (f>s){
+        cout << "The larger no. is " << f <<"\n";
+    }
+    else {
+        cout << "The larger no. is " << s <<"\n";
+    }
+   
+    return 0;
+}
+
+#--------------------------------------------------------------------------------------------------------------------------------------#
+
+2) Take a no. as input and determine whether it is even or odd.
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    int n;
+
+   cout << "Enter the number :  ";
+   cin >> n;
+
+    if (n % 2 == 0){
+        cout << "The entered no. is EVEN." <<"\n";
+    }
+    else {
+        cout << "The entered no. is ODD."  <<"\n";
+    }
+    return 0;
+}
+#------------------------------------------------------------------------------------------------------------------------------#
+
+3) Take a number as input and determine whether it is positive, negative, or zero.
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    int n;
+
+   cout << "Enter the number :  ";
+   cin >> n;
+
+    if (n == 0){
+        cout << "The entered no. is ZERO" <<"\n";
+    }
+    if (n > 0){
+        cout << "The entered no. is POSITIVE."  <<"\n";
+    }
+        if (n < 0){
+        cout << "The entered no. is NEGATIVE."  <<"\n";
+    }
+    return 0;
+}
+#------------------------------------------------------------------------------------------------------------------------------#
+
+4) Take a year as input and determine whether it is a leap year.
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    int n;
+
+   cout << "Enter the year :  ";
+   cin >> n;
+
+    if (n % 100 == 0){
+        if(n % 400 == 0){
+            cout << "The entered year is a Leap Year"  <<"\n"; 
+        }else {
+            cout << "The entered year is NOT a Leap Year"  <<"\n";
+        }
+    }
+    else {
+        if (n % 4 == 0) {
+            cout << "The entered year is a Leap Year" <<"\n"; 
+        }
+        else {
+            cout << "The entered year is NOT a Leap Year"  <<"\n";
+        }
+    }
+
+    return 0;
+}
+
+#--------------------------------------------------------------------------------------------------------------------------------------#
+
+5) Take the purchase amount as input and apply the following discount and print final amount.
+
+--------------------|--------------------
+Amount              |       Discount
+--------------------|--------------------
+0-5000              |        0%
+5001-7000           |        5%
+7001-9000           |        10%
+more than 9000      |        20%   
+--------------------|--------------------
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    float a;
+    float Discount;
+    float finalAmt;
+
+   cout << "Enter the purchase Amount :  ";
+   cin >> a;
+
+    if (a > 0 && a <= 5000){
+        Discount = 0; 
+    }
+    else if (a >= 5001 && a <= 7000) {
+        Discount = 5;  
+    }
+    else if (a >= 7001 && a <= 9000){
+        Discount = 10; 
+    }
+    else {
+        Discount = 20; 
+    }
+
+    finalAmt = a - (a* Discount/100);
+
+    cout << "Discount is : " << Discount << "%\n";
+    cout << "Final amt is : " << finalAmt << "\n";    
+
+    return 0;
+}
+#--------------------------------------------------------------------------------------------------------------------------------------#
+
