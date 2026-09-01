@@ -3,24 +3,30 @@
 using namespace std;
 
 int main() {
-    int a;
+    float a;
+    float Discount;
+    float finalAmt;
 
-    a= 900; 
+   cout << "Enter the purchase Amount :  ";
+   cin >> a;
 
-    if (a<50){
-        cout << "Line 1" <<"\n";
+    if (a > 0 && a <= 5000){
+        Discount = 0; 
     }
-    else if (a==50){
-        cout << "Line 2" <<"\n";
+    else if (a >= 5001 && a <= 7000) {
+        Discount = 5;  
     }
-    else if (a>8){
-        cout << "Line 3" <<"\n";
+    else if (a >= 7001 && a <= 9000){
+        Discount = 10; 
     }
-    else if (a>=5){
-        cout << "Line 4" <<"\n";
-    }        
-    else
-        cout << "Last Else";
-   
+    else {
+        Discount = 20; 
+    }
+
+    finalAmt = a - (a* Discount/100);
+
+    cout << "Discount is : " << Discount << "%\n";
+    cout << "Final amt is : " << finalAmt << "\n";    
+
     return 0;
 }
