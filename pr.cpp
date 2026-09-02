@@ -2,10 +2,14 @@
 using namespace std;
 
 int main() {
-    int n=10;
+    int n, fact=1;
 
-for (int i=1; i<=n; i++){
-    cout << "Hello,Drushti!!" << "\n" ;
-}   
+    cout << "Enter the no. : ";
+    cin >> n;
+
+    for (int i=n ; i>=1; i--) {
+        fact *= i;
+    }
+    cout << "Factorial is : " << fact << "\n";
 return 0;
 }
