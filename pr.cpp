@@ -1,32 +1,26 @@
 #include <iostream>
-#include <string>
 using namespace std;
 
 int main() {
-    float a;
-    float Discount;
-    float finalAmt;
+    int m;
 
-   cout << "Enter the purchase Amount :  ";
-   cin >> a;
+    cout << "Enter month number : ";
+    cin >> m;
 
-    if (a > 0 && a <= 5000){
-        Discount = 0; 
+    if( m >= 1 && m <= 2) {
+        cout << "It is Winter.";
     }
-    else if (a >= 5001 && a <= 7000) {
-        Discount = 5;  
+    else if (m >= 3 && m <= 5 ) {    
+        cout << "It is Summer.";
     }
-    else if (a >= 7001 && a <= 9000){
-        Discount = 10; 
+    else if (m >= 6 && m <= 9)   {
+        cout << "It is Monsoon.";
+    }
+    else if (m == 10) {
+        cout << "It is Autumn.";
     }
     else {
-        Discount = 20; 
+        cout << "It is Winter.";
     }
-
-    finalAmt = a - (a* Discount/100);
-
-    cout << "Discount is : " << Discount << "%\n";
-    cout << "Final amt is : " << finalAmt << "\n";    
-
-    return 0;
+return 0;
 }
