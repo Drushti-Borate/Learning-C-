@@ -2,10 +2,15 @@
 ##                                           TOPICS covered in this file are:                                                 ##
 #------------------------------------------------------------------------------------------------------------------------------#
 
--
--
--
--
+- Control-Flow / Conditional Statements
+- If-Else Statement
+- Else-If Ladder
+- Differences between IF-Ladder  &  Else-If Ladder
+- Nested-If 
+- Decision Making Statements
+- Practice Questions of else-if and if
+- Switch
+- Rules for Switch
 
 #------------------------------------------------------------------------------------------------------------------------------#
 #------------------------------------------------------------------------------------------------------------------------------#
@@ -355,3 +360,262 @@ int main() {
 }
 #--------------------------------------------------------------------------------------------------------------------------------------#
 
+6)  Take character as input and check whether it is a vowel or consonant (using if-else). 
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    char ch ;
+
+    cout << "Enter character : ";
+    cin >> ch;
+
+    if( ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') {
+        cout << "It is a vowel.";
+    }
+    else {    
+        cout << "It is a consonant.";
+    }
+
+return 0;
+}
+#--------------------------------------------------------------------------------------------------------------------------------------#
+
+# Switch
+- Switch is a control statement used to execute one block of code from multiple choices based on the value of an expression.
+- It is used when we have one variable and many possible exact values
+
+# Break 
+* What does break do?
+
+- break stops the switch statement after the matching case is executed.
+- Without break, C++ may continue executing the following cases. This is called fall-through.
+
+#--------------------------------------------------------------------------------------------------------------------------------------#
+Example 1: Take day number as input and print corresponding day Name
+        (1-Monday, 2-Tuesday .. and so on)
+
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    int day;
+
+    cout << "Enter day number: ";
+    cin >> day;
+
+    switch(day) {
+
+        case 1:
+            cout << "Monday";
+            break;
+
+        case 2:
+            cout << "Tuesday";
+            break;
+
+        case 3:
+            cout << "Wednesday";
+            break;
+
+        default:
+            cout << "Invalid day";
+    }
+
+    return 0;
+}
+#--------------------------------------------------------------------------------------------------------------------------------------#
+
+# Rules for Switch :
+
+1) Case values must be unique. You cannot have the same case twice
+2) Case value must be a constant. Usually we use int, char, etc.
+3) Case value does not passes Float values.
+
+# IMP for Interview
+4) Is writing break compulsory in Switch ????
+--->> Noo!!! Break is not compulsory in Switch, but if not applied then it can occur fall-through.
+Fall-through means cases will run until break is applied.
+
+5) Default is also not IMP , it is OPTIONAL. if not applied default then it will print no output.
+
+#------------------------------------------------------------------------------------------------------------------------------#
+#                                                       Practice Questions 
+#------------------------------------------------------------------------------------------------------------------------------#
+
+1) Take character as input and check whether it is a vowel or consonant (using switch).
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    char ch ;
+
+    cout << "Enter character : ";
+    cin >> ch;
+
+    switch(ch) {
+        case 'a':
+        case 'e':
+        case 'i':
+        case 'o':
+        case 'u':
+
+        cout << "It is a vowel.";
+        break;
+
+        default:
+        cout << "It is a consonant.";
+    }
+
+ return 0;
+}
+#--------------------------------------------------------------------------------------------------------------------------------------#
+
+2) Take age as input and determine whether the person is eligible to vote.
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int age;
+
+    cout << "Enter age: ";
+    cin >> age;
+
+    if( age > 18) {
+        cout << "Eligible to VOTE.";
+    }
+    else {    
+        cout << "Non-Eligible to VOTE.";
+    }
+
+return 0;
+}
+#--------------------------------------------------------------------------------------------------------------------------------------#
+
+3) Take a number as input and check whether it is divisible by 5.
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int n;
+
+    cout << "Enter no: ";
+    cin >> n;
+
+    if( n % 5 == 0) {
+        cout << "Divisible by 5.";
+    }
+    else {    
+        cout << "Not Divisible by 5.";
+    }
+return 0;
+}
+#--------------------------------------------------------------------------------------------------------------------------------------#
+
+4) Take a character as input and determine whether it is uppercase or lowercase.
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    char ch;
+
+    cout << "Enter character : ";
+    cin >> ch;
+
+    if( ch >= 'A' && ch <= 'Z') {
+        cout << "It is UPPERCASE.";
+    }
+    else if (ch >= 'a' && ch <= 'z' ) {    
+        cout << "It is LOWERCASE.";
+    }
+    else {
+        cout << "It is not a alphabet.";
+    }
+return 0;
+}
+#--------------------------------------------------------------------------------------------------------------------------------------#
+
+5) Takes a month number (1-12) as input and prints the corresponding season.
+
+# Solving using IF-ELSE
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int m;
+
+    cout << "Enter month number : ";
+    cin >> m;
+
+    if( m >= 1 && m <= 2) {
+        cout << "It is Winter.";
+    }
+    else if (m >= 3 && m <= 5 ) {    
+        cout << "It is Summer.";
+    }
+    else if (m >= 6 && m <= 9)   {
+        cout << "It is Monsoon.";
+    }
+    else if (m == 10) {
+        cout << "It is Autumn.";
+    }
+    else {
+        cout << "It is Winter.";
+    }
+return 0;
+}
+
+#------------------------------------OR-------------------------------#
+
+# Solving using IF-ELSE
+#include <iostream>
+using namespace std;
+
+int main() {
+    int m;
+
+    cout << "Enter month number : ";
+    cin >> m;
+
+
+switch(m) {
+    case 1:
+    case 2:
+        cout << "Winter";
+        break;
+
+    case 3:
+    case 4:
+    case 5:
+        cout << "Summer";
+        break;
+
+    case 6:
+    case 7:
+    case 8:
+    case 9:
+        cout << "Monsoon";
+        break;
+
+    case 10:
+        cout << "Autumn";
+        break;
+
+    case 11:
+    case 12:
+        cout << "Winter";
+        break;
+
+    default:
+        cout << "Invalid month";
+}
+#--------------------------------------------------------------------------------------------------------------------------------------#
