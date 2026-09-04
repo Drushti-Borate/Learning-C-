@@ -2,15 +2,15 @@
 using namespace std;
 
 int main() {
-    int n, fact=1;
+    int n;
 
-    cout << "Enter the no. : ";
+    cout << "Enter a number : ";
     cin >> n;
 
-    for (int i=1 ; i<=n; i++) {
-       if(n % i == 0) {
-       cout << "Factors are : " << i << "\n"; 
-       }
+    for (int i=1; i<=n ; i++) {
+      if(i % 2 != 0){
+        cout << "The digits in this no. are : " << i << "\n";
+      }
     }
 return 0;
-}   
+}
