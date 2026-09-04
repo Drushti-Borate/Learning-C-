@@ -221,3 +221,82 @@ return 0;
 
 9) Take a input N as input and count the total no. of digits in it.
 
+#include <iostream>
+using namespace std;
+
+int main() {
+    int n, count = 0;
+
+    cout << "Enter a number : ";
+    cin >> n;
+
+    for (; n!= 0; n = n/10) {
+      count++;
+    }
+    cout << "The digits in this no. are : " << count << "\n";
+return 0;
+}
+#------------------------------------------------------------------------------------------------------------------------------#
+
+10) Take a input N as input and print its multiplication table. 
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int n, table = 0;
+
+    cout << "Enter a number : ";
+    cin >> n;
+
+    for ( int i = 1 ; i <= 12;  i++ ) {
+      table = n*i;
+      cout << n << " x " << i << " = "<< table << "\n";
+    }
+return 0;
+}
+#------------------------------------------------------------------------------------------------------------------------------#
+
+11) Take a and b as input and print a raise to the power b.
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a,b, result=1;
+
+    cout << "Enter value of a : ";
+    cin >> a;
+
+   cout << "Enter value of b : ";
+    cin >> b;
+
+    for ( int i = 1 ; i <= b;  i++ ) {
+      result *= a;
+      cout << i << " x " << a << " = "<< result << "\n";
+    }
+return 0;
+}
+#------------------------------------------------------------------------------------------------------------------------------#
+
+12) Take a number N as input and print all even numbers from 1 to N.
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int n;
+
+    cout << "Enter value : ";
+    cin >> n;
+
+    for ( int i = 0 ; i <= n ;  i++ ) {
+      if (i % 2 == 0){
+      cout << "The Even nos are " << i << "\n";
+    }}
+return 0;
+}
+#------------------------------------------------------------------------------------------------------------------------------#
+
+13) Take a number as input and determine whether it is an Strong number or not.
+
