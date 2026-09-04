@@ -162,4 +162,62 @@ return 0;
 
 6) Take a no. as input and determine whether it is prime or not.
 
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    int n, c=0;
+
+    cout << "Enter the no. : ";
+    cin >> n;
+
+    for (int i=1 ; i<=n; i++) {
+       if(n % i == 0) 
+       c++;
+    }   
+       cout << ((c == 2) ? "It is a Prime number\n" : "Not a Prime number\n"); 
+return 0;
+}   
+#------------------------------------------------------------------------------------------------------------------------------#
+
+7) Take a input N as input and print numbers from 1 to N.
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int n;
+
+    cout << "Enter the value : ";
+    cin >> n;
+
+    for (int i=1; i<=n ; i++) {
+        cout << i << "\n";
+    }
+return 0;
+}
+#------------------------------------------------------------------------------------------------------------------------------#
+
+8) Take a input N as input and print all odd numbers from 1 to N.
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int n;
+
+    cout << "Enter the value of N : ";
+    cin >> n;
+
+    for (int i=1; i<=n ; i++) {
+      if(i % 2 != 0){
+        cout << "The odd nos are : " << i << "\n";
+      }
+    }
+return 0;
+}
+#------------------------------------------------------------------------------------------------------------------------------#
+
+9) Take a input N as input and count the total no. of digits in it.
 
