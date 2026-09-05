@@ -136,3 +136,75 @@ While = "jab tak condition true hai, kaam karte raho."
 #------------------------------------------------------------------------------------------------------------------------------#
 
 1) Take a number N as input and print its reverse. 
+
+#include <iostream>
+using namespace std;
+
+int main() {
+int n, lastDigit, reverse = 0;
+
+cout << "Enter the number : ";
+cin >> n;
+
+while (n > 0) {
+    lastDigit = n % 10;
+    reverse = reverse * 10 + lastDigit;
+    n = n / 10;
+}
+
+cout << "The reverse of entered number is : " << reverse << "\n";
+return 0;
+}
+#------------------------------------------------------------------------------------------------------------------------------#
+
+2) Take a number N as input and calculate the sum of its digits.
+
+#include <iostream>
+using namespace std;
+
+int main() {
+int n, lastDigit, sum = 0;
+
+cout << "Enter the number : ";
+cin >> n;
+
+while (n > 0) {
+    lastDigit = n % 10;
+    sum += lastDigit;
+    n = n / 10;
+}
+
+cout << "The sum of entered digits is : " << sum << "\n";
+return 0;
+}
+#------------------------------------------------------------------------------------------------------------------------------#
+
+3) Take a number N as input and determine whether it is a Palindrome or not.
+
+#include <iostream>
+using namespace std;
+
+int main() {
+int n, original, lastDigit, reverse = 0;
+
+cout << "Enter the number: ";
+cin >> n;
+
+original = n;
+
+while (n > 0) {
+    lastDigit = n % 10;
+    reverse = reverse * 10 + lastDigit;
+    n = n / 10;
+}
+
+cout << ((reverse == original) 
+    ? "The given number is a PALINDROME."
+    : "The given number is NOT a PALINDROME.");
+return 0;
+}
+#------------------------------------------------------------------------------------------------------------------------------#
+
+4) Take a number N as input and determine whether it is an ARMSTRONG number or not.
+
+
