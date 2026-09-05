@@ -2,14 +2,10 @@
 using namespace std;
 
 int main() {
-    int n;
+int i,n;
 
-    cout << "Enter value : ";
-    cin >> n;
-
-    for ( int i = 0 ; i <= n ;  i++ ) {
-      if (i % 2 == 0){
-      cout << "The Even nos are " << i << "\n";
-    }}
+    for (i = 1; ; i++) {
+      cout << i << "\n" ; 
+    }
 return 0;
 }
