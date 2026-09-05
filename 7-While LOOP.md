@@ -14,17 +14,18 @@ while (condition) {
     // code
 }
 
+#------------------------------------------------------------------------------------------------------------------------------#
 # Iska flow:
 
-Condition check
-      ↓
-   true?
-   ↙    ↘
- Yes     No
- ↓        ↓
-Code     Stop
- ↓
-Condition dobara check
+                        Condition check
+                            ↓
+                        true?
+                        ↙    ↘
+                        Yes     No
+                        ↓        ↓
+                        Code     Stop
+                        ↓
+                        Condition dobara check
 
 #------------------------------------------------------------------------------------------------------------------------------#
 # Example: Maan lo hume 1 se 5 tak print karna hai:
@@ -128,4 +129,10 @@ Initialization aur update alag likhte hain.
 #------------------------------------------------------------------------------------------------------------------------------#
 # So tumhare liye simple rule:
 While = "jab tak condition true hai, kaam karte raho."
+
+
 #------------------------------------------------------------------------------------------------------------------------------#
+#                                                       Practice Questions 
+#------------------------------------------------------------------------------------------------------------------------------#
+
+1) Take a number N as input and print its reverse. 
