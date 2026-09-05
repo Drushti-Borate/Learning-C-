@@ -3,6 +3,8 @@
 #------------------------------------------------------------------------------------------------------------------------------#
 
 - LOOPS
+- Basic Syntax : For Loop
+- Practice Questions 
 
 
 
@@ -40,6 +42,11 @@ ex : so i have to print Hello for 5 times. so to print it i need to write the co
 # Basic Syntax : For Loop
 
 for (start; stop; step){ }
+
+
+# for ke 3 parts hote hain:
+
+for (initialization ; condition ; update)
 
 #------------------------------------------------------------------------------------------------------------------------------#
 Example : you want to print hello 5 times so,
@@ -300,3 +307,142 @@ return 0;
 
 13) Take a number as input and determine whether it is an Strong number or not.
 
+# Theory:  
+Strong number woh number hota hai jisme uske har digit ka factorial nikalke unko add karo, aur jo sum aaye woh original number ke equal ho.
+
+- Example: 145
+
+Digits: 1, 4, 5
+
+Factorials:
+
+1! = 1
+4! = 24
+5! = 120
+
+Add: 1 + 24 + 120 = 145
+
+Original number bhi 145 hai.
+
+👉 Therefore, 145 is a Strong Number. ✅
+============================================================================
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int n, original, digit, fact, sum = 0;
+
+    cout << "Enter a number : ";
+    cin >> n;
+
+    original = n;
+
+    for (; n != 0; n = n / 10) {
+        digit = n % 10;
+        fact = 1;
+
+        for (int i = 1; i <= digit; i++) {
+            fact = fact * i;
+        }
+        sum = sum + fact;
+    }
+    if (sum == original) {
+        cout << "It is a Strong Number";
+    }
+    else {
+        cout << "It is not a Strong Number";
+    }
+    return 0;
+}
+#------------------------------------------------------------------------------------------------------------------------------#
+
+# Infinite loop 
+
+-When the value keeps running on that is called as a infinite loop.
+-in the condition (_;_;_) here there is no compulsion to always write the conditions.
+-Infinite loop = jab loop kabhi stop nahi hota aur continuously execute hota rehta hai.
+-Simple rule: Agar loop ki stopping condition kabhi false nahi hoti → Infinite Loop.
+
+#------------------------------------------------------------------------------------------------------------------------------#
+# Example 1:
+
+#include <iostream>
+using namespace std;
+
+int main() {
+int i;
+
+    for (i = 1; ;) {
+      cout << i << "\n" ; 
+    }
+return 0;
+} 
+# ---->> Explaination: 
+
+here , Initialization  = i = 1
+        Condition      = blank
+        Update         = blank
+so now , 
+i = 1 sirf ek baar set hoga.
+
+Phir condition blank hai.
+C++ mein for loop mein agar condition blank ho, toh usse effectively true maana jaata hai.
+Aur update bhi nahi hai.  
+👉 1 continuously print hoga.      
+
+#------------------------------------------------------------------------------------------------------------------------------#
+# Example 2:
+
+#include <iostream>
+using namespace std;
+
+int main() {
+int i,n;
+
+    for (i = 1; i <= n; i++) {
+      cout << i << "\n" ; 
+    }
+return 0;
+}
+# ---->> Explaination: 
+
+here , Initialization  = i = 1
+        Condition      = i <= n
+        Update         = i++
+
+Lekin ek problem hai ⚠️
+Tumne n ko input nahi diya:
+
+cin >> n;
+
+missing hai.
+n ke andar initially koi reliable value nahi hai.
+Isliye ye code properly defined nahi hai. n ko pehle input/initialize karna chahiye
+👉 Ye infinite loop nahi hai, assuming n has a valid initialized/input value.
+
+#------------------------------------------------------------------------------------------------------------------------------#
+# Example 3:
+
+#include <iostream>
+using namespace std;
+
+int main() {
+int i,n;
+
+    for (i = 1; ; i++) {
+      cout << i << "\n" ; 
+    }
+return 0;
+}
+# ---->> Explaination: 
+
+here , Initialization  = i = 1
+        Condition      = blank
+        Update         = i++
+
+Condition blank hai → effectively always true.
+But har iteration ke baad: i++;
+👉 Ye bhi infinite loop hai, but 1 continuously print nahi hoga. Numbers continuously increase honge.       
+
+#------------------------------------------------------------------------------------------------------------------------------#
