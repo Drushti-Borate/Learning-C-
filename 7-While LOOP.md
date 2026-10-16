@@ -86,12 +86,12 @@ Jab: i = 6 hoga:
 int i = 1;
 
 Starting value.
-
+#---------------------------------------------------------------
 2. Condition
 while (i <= 5)
 
 Jab tak ye true hai, loop chalega.
-
+#---------------------------------------------------------------
 3. Update
 i++;
 
@@ -126,6 +126,18 @@ while (condition) {
 }
 
 Initialization aur update alag likhte hain.
+#---------------------------------------------------------------
+🧠 Ekdum simple trick
+
+Question padhte waqt khud se poochna:
+# "Mujhe pata hai kitni/range mein baar loop chalana hai?"
+
+Haan → for usually best
+for (int i = 1; i <= n; i++)
+
+# Nahi, bas ek condition hai "jab tak ye hota rahe" → while usually best
+while (condition)
+
 #------------------------------------------------------------------------------------------------------------------------------#
 # So tumhare liye simple rule:
 While = "jab tak condition true hai, kaam karte raho."
