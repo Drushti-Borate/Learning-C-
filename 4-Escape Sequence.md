@@ -31,8 +31,7 @@ Wrong: cout << "Hello, "Golu"";
 
 ❌ Compile Error
 
-Reason: The compiler treats "Golu" as the end of one string
-and gets confused.
+Reason: The compiler treats "Golu" as the end of one string and gets confused.
 
 \===========================================================
 # Solution
@@ -201,15 +200,15 @@ int main() {
 using namespace std;
 
 int main() {
-    int a, b;
-    int temp = a;
+    int a, b, temp;
+    temp = a;
 
     cout << "Enter first no = ";
     cin >> a;
 
     cout << "Enter second no = ";
     cin >> b;
-
+    temp = a;
     a = b;
     b = temp;
 
