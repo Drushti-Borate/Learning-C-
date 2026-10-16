@@ -88,7 +88,7 @@ return 0;
 }
 #------------------------------------------------------------------------------------------------------------------------------#
 
-2) Take a input N as input and print numbers from N to 1.
+2) Take N as input and print numbers from N to 1.
 
 #include <iostream>
 using namespace std;
@@ -106,7 +106,7 @@ return 0;
 }
 #------------------------------------------------------------------------------------------------------------------------------#
 
-3) Take a input N as input and calculate the sum of first N natural numbers.
+3) Take N as input and calculate the sum of first N natural numbers.
 
 #include <iostream>
 using namespace std;
@@ -125,7 +125,7 @@ return 0;
 }
 #------------------------------------------------------------------------------------------------------------------------------#
 
-4) Take a input N as input and calculate its factorial.
+4) Take N as input and calculate its factorial.
 
 #include <iostream>
 using namespace std;
@@ -185,7 +185,7 @@ return 0;
 }   
 #------------------------------------------------------------------------------------------------------------------------------#
 
-7) Take a input N as input and print numbers from 1 to N.
+7) Take N as input and print numbers from 1 to N.
 
 #include <iostream>
 using namespace std;
@@ -203,7 +203,7 @@ return 0;
 }
 #------------------------------------------------------------------------------------------------------------------------------#
 
-8) Take a input N as input and print all odd numbers from 1 to N.
+8) Take N as input and print all odd numbers from 1 to N.
 
 #include <iostream>
 using namespace std;
@@ -223,7 +223,7 @@ return 0;
 }
 #------------------------------------------------------------------------------------------------------------------------------#
 
-9) Take a input N as input and count the total no. of digits in it.
+9) Take N as input and count the total no. of digits in it.
 
 #include <iostream>
 using namespace std;
