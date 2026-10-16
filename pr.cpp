@@ -2,12 +2,10 @@
 using namespace std;
 
 int main() {
-int n, original, lastDigit, reverse = 0;
+int n, lastDigit, reverse = 0;
 
-cout << "Enter the number: ";
+cout << "Enter the number : ";
 cin >> n;
-
-original = n;
 
 while (n > 0) {
     lastDigit = n % 10;
@@ -15,9 +13,6 @@ while (n > 0) {
     n = n / 10;
 }
 
-cout << ((reverse == original) 
-    ? "The given number is a PALINDROME."
-    : "The given number is NOT a PALINDROME.");
+cout << "The reverse of entered number is : " << reverse << "\n";
 return 0;
 }
-
