@@ -39,10 +39,10 @@ int main() {
     cout << a - b << "\n";
     cout << a * b << "\n";
     cout << a / b << "\n";
-    cout << a % b << "\n";
-    
+    cout << a % b << "\n";    
     return 0;
 }
+
 #------------------------------------------------------------------------------------------------------------------------------#
 Example 1: for using increment & decrement it only +1 OR -1 
 
@@ -176,8 +176,8 @@ a += 10 ;             --->> So here instead of writing a = a+10 we only write a 
 cout << a << "\n";
     return 0;
 }
-
--Example 1:
+===============================================================================================
+-Example 2:
 
 #include <iostream>
 using namespace std;
