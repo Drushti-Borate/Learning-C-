@@ -30,6 +30,11 @@ int main () {
     cout << "Hello from NYC!" << endl; 
     return 0;
 } 
+
+#include <iostream>
+#using namespace std;
+
+
 #------------------------------------------------------------------------------------------------------------------------------#
 # Module 2: Fundamentals
 
@@ -127,6 +132,7 @@ So to avoid this we use Constants, we will always write it like this while decla
 so now it will give the output value as 10. 
 --but while using the CONSTANT we need to initialize the value for variable, otherwise it will give error.
 #--------------------------------------------------------------------------------------------------------------------------------#
+
 # Classification of Data Types in C++
 
 -Data Types in C++ are broadly classified into three categories:
@@ -204,9 +210,9 @@ it means converting from one type to another.
 #------------------------------------------------------------------------------------------------------------------------------#
 # Types of Conversion:
 
-1) Implicit / Widening - it means we are making the small look big 
+1) Implicit / Widening - it means we are compiler automatically Widens the value. No need of manual changes.
 
-2) Explicit / Narrowing - it means we are making the big look small
+2) Explicit / Narrowing - it means we are narrowing the value. need of manual writing in code .
 
 # TYPE CONVERSION
       |
@@ -268,6 +274,13 @@ double → int
 Output: 10
 
 👉 Isko Explicit Type Conversion / Type Casting kehte hain because conversion programmer ne manually specify kiya hai.
+
+=============================================================================
+# One-line trick:
+
+Implicit = I didn't tell the compiler, it did it itself.
+
+Explicit = I explicitly told the compiler what type I want.
 
 #------------------------------------------------------------------------------------------------------------------------------#
 # Note : In C++ when you divide int by int then the output will also be int.
