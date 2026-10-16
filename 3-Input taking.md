@@ -52,7 +52,7 @@ Examples:
 Place Values:
 
 Bit:        1    1    0    1
-Power:     2³   2²   2¹   2⁰
+Power:      2³   2²   2¹   2⁰
 Value:      8    4    2    1
 
 Example:
@@ -303,6 +303,41 @@ int age;
 
 --->> So the back stage problem here is that cin >> ke baad Enter (\n) input buffer mein reh jaata hai. Jab getline() call hota hai, woh us pending \n ko read karke input ko empty maan leta hai.
 
+# 🧠 Ek simple visual
+
+User types:
+
+71 + Enter
+
+Input buffer:
+
+┌────┬────┐
+│ 71 │ \n │
+└────┴────┘
+
+cin >> age:
+
+┌────┐
+│ 71 │ → age
+└────┘
+
+Buffer mein bacha:
+┌────┐
+│ \n │
+└────┘
+
+Then:
+
+getline(cin, name);
+
+getline() buffer mein dekhta hai:
+
+\n
+
+→ "Enter mil gaya!"
+→ line empty hai
+→ name = ""
+
 #------------------------------------------------------------------------------------------------------------------------------#
 --->> so we will solve this issue by using this:
 
@@ -354,8 +389,7 @@ int age;
 
 What is an Input Buffer?
 
-• Input Buffer is a temporary memory where keyboard input
-  is stored before being read by the program.
+• Input Buffer is a temporary memory where keyboard input is stored before being read by the program.
 
 Flow:
 
@@ -383,15 +417,13 @@ Input:
 
 21⏎
 
-(⏎ means Enter key or '\n')
+# (⏎ means Enter key or '\n')
 
 =========================================================
 WHAT HAPPENS?
 =========================================================
 
-When you type:
-
-21⏎
+When you type: 21⏎
 
 Buffer stores:
 
@@ -494,11 +526,7 @@ getline()
 ✔ Reads the whole line
 ✔ Removes '\n' from the buffer
 
-Before getline()
-
-Always use:
-
-cin.ignore();
+Before getline(), Always use:  cin.ignore();
 
 when cin >> was used before it.
 
@@ -509,12 +537,8 @@ INTERVIEW QUESTION
 Q. Why do we use cin.ignore() before getline()?
 
 Answer:
-
-Because cin >> leaves the newline character ('\n')
-inside the input buffer. getline() reads that newline
-immediately and returns an empty string. cin.ignore()
-removes the leftover newline, allowing getline() to
-accept the actual user input.
+Because cin >> leaves the newline character ('\n') inside the input buffer. getline() reads that newline immediately and returns an empty string. cin.ignore()
+removes the leftover newline, allowing getline() to accept the actual user input.
 
 =========================================================
 
@@ -548,8 +572,7 @@ int a = 10, b = 5;
                     endl vs \n  (C++ Notes)
 ===========================================================
 
-Both `endl` and `\n` are used to print the next line,
-but they are NOT exactly the same.
+Both `endl` and `\n` are used to print the next line, but they are NOT exactly the same.
 
 -----------------------------------------------------------
 1) \n (New Line Character)
@@ -619,16 +642,13 @@ Computer Screen
 
 Reason:
 -------
-Buffering improves performance because the computer
-doesn't write to the screen after every single output.
+Buffering improves performance because the computer doesn't write to the screen after every single output.
 
 ===========================================================
 What is Buffer Flush?
 ===========================================================
 
-Flush means:
-"Empty the output buffer and immediately display
-everything on the screen."
+Flush means: "Empty the output buffer and immediately display everything on the screen."
 
 Normally the buffer is flushed when:
 
@@ -641,23 +661,19 @@ Normally the buffer is flushed when:
 Example
 ===========================================================
 
-Without endl
+# Without endl
 
 cout << "Loading...";
 
-Output:
+Output: May stay inside the buffer for a short time.
 -------
-May stay inside the buffer for a short time.
 
-
-With endl
+# With endl
 
 cout << "Loading..." << endl;
 
-Output:
+Output: Displayed immediately because `endl` flushes the buffer.
 -------
-Displayed immediately because `endl`
-flushes the buffer.
 
 ===========================================================
 Performance Difference
