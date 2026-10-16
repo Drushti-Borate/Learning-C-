@@ -29,7 +29,7 @@ Example 1- suppose there's a book shelf and it has books, you have 3-4 books ext
 Example 2- you are going to college, while leaving the home you first see that the weather is normal or rainy, if the weather is rainy
           then you will carry an umbrella. But if the weather is not rainy then you will not carry the umbrella.
 
-        - also here is the same condition is checked first, and then applied. So Decision-Making is performed 
+        - also here is the same, condition is checked first, and then applied. So Decision-Making is performed 
 
 #--------------------------------------------------------------------------------------------------------------------------------------#
 
@@ -107,9 +107,8 @@ int main() {
 
 # Else-If Ladder:
 
-Example : Suppose you want to eat a icecream and you sent your sister to the shop to buy you one. but before going out she asks you your icecream 
-          flavour preference, you say bring "Vanilla" , but then she asks what else to bring if "vanilla" is not available, you give her 2-3 other options. but your priority is "Vanilla".
-          
+Example : Suppose you want to eat a icecream and you sent your sister to the shop to buy you one. but before going out she asks you your icecream flavour preference, 
+          you say bring "Vanilla" , but then she asks what else to bring if "vanilla" is not available, you give her 2-3 other options. but your priority is "Vanilla".
           so like this when you have multiple conditions and it works on that any condition satisfying becomes True then in programming it becomes a Else-If Ladder. So it goes on with a sequence of True i.e if the condition is False then only it moves to the next line.
 #--------------------------------------------------------------------------------------------------------------------------------------#
 
@@ -180,7 +179,6 @@ int main() {
 IF-Ladder
 - it is independent, because it sequentially checks the conditions, if found one satisfied then prints the output.
 
-
 Else-If Ladder
 - it is dependent.
 
@@ -189,7 +187,6 @@ Else-If Ladder
 # Nested-If :
 
 - Multiple conditions check hoti hai. ek condition ke andar or ek do conditions hoti hai.
-
 
 #--------------------------------------------------------------------------------------------------------------------------------------#
 
@@ -578,7 +575,7 @@ return 0;
 
 #------------------------------------OR-------------------------------#
 
-# Solving using IF-ELSE
+# Solving using SWITCH: 
 #include <iostream>
 using namespace std;
 
